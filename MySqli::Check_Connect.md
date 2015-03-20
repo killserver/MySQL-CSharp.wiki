@@ -1,4 +1,4 @@
-# Check_Connect
+# MySqli::Check_Connect
 
 ## Описание:
 ***
