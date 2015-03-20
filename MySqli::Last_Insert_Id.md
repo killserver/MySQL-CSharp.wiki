@@ -21,7 +21,7 @@ namespace ConsoleApplication1
         static void Main(string[] args)
         {
             MySqli Test = new MySqli("127.0.0.1", "root", "", "mysql");
-            Dictionary&lt;string, List&lt;string&gt;&gt; cols = Test.ReturnInsert("test");
+            Dictionary<string, List<string>> cols = Test.ReturnInsert("test");
             bool vals = Test.Insert("test", cols);
             if(vals) {
                 long tt = Test.Last_Insert_Id();
