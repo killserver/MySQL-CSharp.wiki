@@ -16,16 +16,17 @@ int Count ( [string table, [List<string> cols = null, List<string> where = null]
 
 ### table
 > Название таблицы в Базе Данных
+
 ### cols
 > **Не обязательно к заполнению**
 
-> Переменная в которой хранятся подготовленные к <a href="index.php?page=prepare-select">выборке</a> поля
+> Переменная в которой хранятся подготовленные к [выборке](../MySqli::PrepareSelect) поля
 
 ### where
 
 > <font color="red"><b>Не обязательно к заполнению</b></font></span>
 
-> Переменная в которой хранятся подготовленные <a href="index.php?page=prepare-where">условия</a> выбора
+> Переменная в которой хранятся подготовленные [условия](../MySqli::PrepareWhere) выбора
 
 ## Примеры:
 ***
