@@ -37,7 +37,7 @@ namespace ConsoleApplication1
         static void Main(string[] args)
         {
             MySqli Test = new MySqli("127.0.0.1", "root", "", "mysql");
-            List&lt;string&gt; = Test.ReturnSelect("test");
+            List<string> = Test.ReturnSelect("test");
             Console.WriteLine(String.Join("\n", tests.ToArray()));
             Console.ReadLine();
         }
