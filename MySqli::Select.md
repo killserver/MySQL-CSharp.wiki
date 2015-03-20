@@ -17,7 +17,7 @@ Dictionary<int, Dictionary<string, string>> Select ( string table, [List<string>
 ### cols
 > **Не обязательно к заполнению**
 
-> Переменная в которой хранятся подготовленные к <a href="index.php?page=prepare-select">выборке</a> поля</span>
+> Переменная в которой хранятся подготовленные к [выборке](./MySqli::PrepareSelect) поля
 
 ### where
 > **Не обязательно к заполнению**
