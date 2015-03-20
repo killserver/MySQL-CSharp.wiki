@@ -1,4 +1,4 @@
-# Last_Insert_Id
+# MySqli::Last_Insert_Id
 
 ## Описание:
 ***
