@@ -20,13 +20,13 @@ int Count ( [string table, [List<string> cols = null, List<string> where = null]
 ### cols
 > **Не обязательно к заполнению**
 
-> Переменная в которой хранятся подготовленные к [выборке](../MySqli::PrepareSelect) поля
+> Переменная в которой хранятся подготовленные к [выборке](./MySqli::PrepareSelect) поля
 
 ### where
 
 > <font color="red"><b>Не обязательно к заполнению</b></font></span>
 
-> Переменная в которой хранятся подготовленные [условия](../MySqli::PrepareWhere) выбора
+> Переменная в которой хранятся подготовленные [условия](./MySqli::PrepareWhere) выбора
 
 ## Примеры:
 ***
